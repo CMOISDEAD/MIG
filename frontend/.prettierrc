@@ -1,0 +1,6 @@
+{
+  "singleQuote": true,
+  "semin": true,
+  "trailingComma": "all",
+  "tabWidth": 2
+}

@@ -1,0 +1,7 @@
+# Ming
+
+## Idea
+
+## Frontend
+
+## Backend
